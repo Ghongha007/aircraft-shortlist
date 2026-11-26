@@ -1,0 +1,904 @@
+[
+ {
+  "short": "F-16",
+  "name": "F-16 Fighting Falcon",
+  "role": "fighter jet",
+  "manual": {
+   "figure": "A-10",
+   "entry": "F-16 Fighting Falcon",
+   "country": "US",
+   "similar": "F/A-18 Hornet, MiG-29 Fulcrum, Mirage F1, J-10, JF-17 Thunder",
+   "role": "Multi-role ground-attack/fighter",
+   "wings": "Mid-mounted, delta-shaped. Missiles are normally mounted at the wing tips",
+   "engines": "One in the body. Oval air intake under the center of the fuselage. Single exhaust",
+   "fuselage": "Long, slender body, widens at air intake. Pointed nose. Bubble canopy",
+   "tail": "Swept-back, tapered fin with square tip. Flats are mid-mounted on the fuselage, delta-shaped with square tips, and a slight negative slant and has two belly fins"
+  }
+ },
+ {
+  "short": "F-15",
+  "name": "F-15 Eagle",
+  "role": "fighter jet",
+  "manual": {
+   "figure": "B-4",
+   "entry": "F-15 Eagle",
+   "country": "US",
+   "similar": "F-14 Tomcat, Su-24 Fencer, Tornado, MiG-29 Fulcrum, Su-27 Flanker",
+   "role": "Air superiority fighter, interceptor",
+   "wings": "High-mounted, semi-delta with angular blunt tips",
+   "engines": "Two mounted in the rear. Diagonally shaped box like air intake alongside the fuselage. Dual exhaust",
+   "fuselage": "Long pointed nose and a bubble canopy. Large box like center section that tapers slightly to the front and rear",
+   "tail": "Two fins with tapered leading edges, straight trailing edges and square tips. Flats mid mounted on the fuselage swept back and tapered with angular blunt tips and a large saw-tooth in the leading edges"
+  }
+ },
+ {
+  "short": "F-22",
+  "name": "F-22 Raptor",
+  "role": "stealth fighter jet",
+  "manual": {
+   "figure": "B-5",
+   "entry": "F-22 Raptor",
+   "country": "US",
+   "similar": "F-15 Eagle, F-14 Tomcat, Su-27 Flanker",
+   "role": "Stealth, air superiority fighter (primary), ground attack",
+   "wings": "High mounted semi-delta shape with rounded trailing edge and square tips. Hard point under each wing",
+   "engines": "Two jet engines in body. Large, square and canted air intakes mounted under the wing's LERX. Small, lo exhausts under the rear body",
+   "fuselage": "Wide square and canted in with tapers at the rear. High mounted bubble canopy and rounded, bullet shaped nose",
+   "tail": "Twin fins are large, tapered, canted out with square tips. Flats mounted on the fuselage are large, angled and protrude to the rear of the fins"
+  }
+ },
+ {
+  "short": "F-35",
+  "name": "F-35 Lightning II",
+  "role": "stealth fighter jet",
+  "manual": {
+   "figure": "A-12",
+   "entry": "F-35 Lightning II",
+   "country": "US",
+   "similar": "F-16",
+   "role": "US Marine Corps fighter, strike",
+   "wings": "",
+   "engines": "",
+   "fuselage": "",
+   "tail": "",
+   "withheld": "Its WEFT description in TC 3-01.80 repeats the F/A-18 Hornet entry word for word (including \"two turbofans\"; the F-35 has one engine), so it is not shown."
+  }
+ },
+ {
+  "short": "F/A-18",
+  "name": "F/A-18 Hornet",
+  "role": "fighter jet",
+  "manual": {
+   "figure": "A-11",
+   "entry": "F/A-18 Hornet",
+   "country": "US",
+   "similar": "F-16 Fighting Falcon, Mig-29 Fulcrum, Su-27 Flanker, F-15 Eagle",
+   "role": "US Marine Corps fighter, strike",
+   "wings": "Mid-mounted, semi delta with prominent leading edge root extension on sides of fuselage from the wing to the front of the cockpit. Missiles are usually on square tips",
+   "engines": "Two turbofans mounted in the aircraft rear section. Oval air intakes under the wings",
+   "fuselage": "Barrel-shaped with solid, pointed nose. Aircraft widens at the air intakes and tapers to the rear. Bubble canopy",
+   "tail": "Swept-back, and tapered tail flats mid-mounted on the body. Twin, swept-back, and tapered tail fins mounted forward on the fuselage. Fins have an outward tilt"
+  }
+ },
+ {
+  "short": "A-10",
+  "name": "A-10 Thunderbolt II",
+  "role": "ground-attack jet",
+  "manual": {
+   "figure": "A-2",
+   "entry": "A-10C Thunderbolt II",
+   "country": "US",
+   "similar": "None, but compares with the Su-25 Frogfoot",
+   "role": "CAS, Ground Attack",
+   "wings": "Low-mounted on the fuselage, untapered to the wheel pods, and equally tapered from the wheel pods to the blunt, curled under tips. Landing gear pods are under the wings",
+   "engines": "Two turbofans mounted externally. Large circular air intakes and round exhausts are located in the tubular cowls",
+   "fuselage": "Flattened, oval front section tapered to the rear. Bubble canopy",
+   "tail": "Flats mid- to low-mounted on the fin, equally tapered with blunt tips. Fin is tapered with a blunt tip and a small fairing in the leading edge"
+  }
+ },
+ {
+  "short": "F-14",
+  "name": "F-14 Tomcat",
+  "role": "fighter jet",
+  "manual": {
+   "figure": "B-3",
+   "entry": "F-14 Tomcat",
+   "country": "US (used by Iran)",
+   "similar": "F-15 Eagle, Su-24 Fencer, Tornado, Su-27 Flanker, MiG-29 Fulcrum",
+   "role": "Air superiority fighter, interceptor",
+   "wings": "High mounted, variable, swept back, and tapered with curved tips",
+   "engines": "Two turbofans in the fuselage. Diagonally shaped, box like air intakes alongside the fuselage. Dual exhausts",
+   "fuselage": "Long, slender, and box like from the air intakes to the rear section. Pointed nose. Bubble canopy",
+   "tail": "Twin tail fins, swept back, tapered and slanted outward. Flats are mid mounted on the fuselage, swept back, and tapered"
+  }
+ },
+ {
+  "short": "Typhoon",
+  "name": "Eurofighter Typhoon",
+  "role": "fighter jet",
+  "manual": {
+   "figure": "B-2",
+   "entry": "Typhoon",
+   "country": "Germany, Italy, Spain, United Kingdom",
+   "similar": "JAS-39 Gripen, Rafale",
+   "role": "Multi-role fighter",
+   "wings": "Low mounted, delta shaped. Canards mid mounted on fuselage below canopy",
+   "engines": "Two turbofans mounted side by side in rear of fuselage. Two rectangular air intakes under the center of the fuselage. Dual exhaust",
+   "fuselage": "Long slender body that widens at air intake. Pointed nose. Bubble canopy",
+   "tail": "Swept back with a tapered fin and square tip. Flats are mid mounted on the fuselage, delta shaped with square tips and a slight negative slant. Two belly fins"
+  }
+ },
+ {
+  "short": "Rafale",
+  "name": "Dassault Rafale",
+  "role": "fighter jet",
+  "manual": {
+   "figure": "B-12",
+   "entry": "Rafale",
+   "country": "France",
+   "similar": "Gripen",
+   "role": "Multi-role fighter",
+   "wings": "Mid mounted delta shaped. Missiles are normally mounted at the wing tips",
+   "engines": "Two turbofans in the fuselage. Semi-oval air intakes on either side of fuselage bottom. Dual exhaust",
+   "fuselage": "Long slender body that widens at air intake. Pointed nose. Bubble canopy",
+   "tail": "Swept back tapered fin with square tip. Flats are mid mounted on the fuselage delta shaped with square tips and a slight negative slant. Two belly fins"
+  }
+ },
+ {
+  "short": "Gripen",
+  "name": "Saab JAS 39 Gripen",
+  "role": "fighter jet",
+  "manual": {
+   "figure": "B-6",
+   "entry": "JAS-39 Gripen",
+   "country": "Sweden",
+   "similar": "Typhoon, Rafale",
+   "role": "All weather, all altitude interceptor, attack, reconnaissance",
+   "wings": "Mid-mounted, delta-shaped. Missiles are normally mounted at the wing tips",
+   "engines": "One turbofan in the body. Rectangle air intakes in the wing roots. Single exhaust. Small canards are high mounted on the air intakes",
+   "fuselage": "Rectangular box shape that widens at air intake with a pointed nose. Bubble canopy",
+   "tail": "Swept-back, tapered fin with square tip. No tail flats"
+  }
+ },
+ {
+  "short": "Mirage 2000",
+  "name": "Dassault Mirage 2000",
+  "role": "fighter jet",
+  "manual": {
+   "figure": "B-11",
+   "entry": "Mirage 2000",
+   "country": "France",
+   "similar": "Mirage III/5, Kfir",
+   "role": "Interceptor",
+   "wings": "Low mounted, delta with clipped tips",
+   "engines": "One turbofan mounted in the fuselage. Semicircular air intakes alongside the fuselage forward of the wings. Large, single exhaust protrudes past the tail",
+   "fuselage": "Tube shaped with pointed nose and bubble canopy",
+   "tail": "No tail flats. Fin is swept back and tapered with a clipped tip"
+  }
+ },
+ {
+  "short": "Tornado",
+  "name": "Panavia Tornado",
+  "role": "strike jet",
+  "manual": {
+   "figure": "A-33",
+   "entry": "Tornado IDS",
+   "country": "Italy, Germany, United Kingdom",
+   "similar": "Su-24 Fencer, F-15 Eagle, MiG-23/-27 Flogger",
+   "role": "Interdictor strike",
+   "wings": "High-mounted, variable, swept-back, and tapered with angular blunt tips",
+   "engines": "Two turbofans in body. Air intakes are diagonal and box like alongside the fuselage forward of the wing roots. Twin exhausts",
+   "fuselage": "Solid needle nose. Body thickens at the midsection and tapers to the tail section. Bubble canopy",
+   "tail": "Tall, swept back, and tapered fin with blunt tip and a step in the leading edge. Flats are large, mid mounted on the body, swept back, and tapered with angular blunt tips"
+  }
+ },
+ {
+  "short": "Hawk",
+  "name": "BAE Hawk",
+  "role": "jet trainer",
+  "manual": {
+   "figure": "A-13",
+   "entry": "Hawk",
+   "country": "United Kingdom",
+   "similar": "Alpha Jet, M.B.326, AMX, F-5 Freedom Fighter",
+   "role": "Light-attack, trainer",
+   "wings": "Low-mounted, swept-back, and tapered with curved tips",
+   "engines": "One turbofan located inside the body. Semicircular air intakes alongside the body forward of the wing roots. Single exhaust",
+   "fuselage": "Club-shaped with pointed nose and a taper to the rear. Bubble canopy",
+   "tail": "Flats are high-mounted on the fuselage, swept-back, and tapered. Swept-back and tapered fin with a curved tip"
+  }
+ },
+ {
+  "short": "Harrier II",
+  "name": "AV-8B Harrier II",
+  "role": "jump-jet attack aircraft",
+  "manual": {
+   "figure": "A-6",
+   "entry": "AV-8B Harrier II",
+   "country": "US, United Kingdom",
+   "similar": "Yak-38 Forger, Mirage F1, AMX",
+   "role": "VSTOL fighter, CAS",
+   "wings": "High-mounted, swept-back, and tapered, negative slant and blunt tips",
+   "engines": "One vectored thrust turbofan mounted in the body. Large semi-circular air intakes that give the body a round appearance from the head-on view",
+   "fuselage": "Thick, rounded, and tapering to a slender tail. Pointed nose and bubble canopy",
+   "tail": "Fin swept-back and tapered with curved tip. Small step in the leading edge. Tail flats high-mounted on fuselage are swept-back with a negative slant and blunt tips. Pointed rear tail cone"
+  }
+ },
+ {
+  "short": "Super Tucano",
+  "name": "Embraer A-29 Super Tucano",
+  "role": "turboprop light attack aircraft",
+  "manual": {
+   "figure": "A-7",
+   "entry": "Embracer A-29 Super Tucano",
+   "country": "Brazil",
+   "similar": "",
+   "role": "Light attack, counter-insurgency aircraft",
+   "wings": "Low-mounted, straight shaped, positive slant, forward tapered wings",
+   "engines": "One turboprop engine mounted in the nose section",
+   "fuselage": "Tubular slender body tapering toward the end",
+   "tail": "Mid-mounted tail flat. Back tapered tail fin with square tip"
+  }
+ },
+ {
+  "short": "MiG-21",
+  "name": "MiG-21",
+  "role": "fighter jet",
+  "manual": {
+   "figure": "A-22",
+   "entry": "MiG-21 Fishbed",
+   "country": "Russia",
+   "similar": "Fitters, all models, Mirage III/5, F-7P Airguard",
+   "role": "Ground attack, interceptor, trainer",
+   "wings": "Mid mounted, delta wing with small square tips",
+   "engines": "One turbojet inside the body. Small round air intake in the nose. Single exhaust",
+   "fuselage": "Long, tubular body with a blunt nose and bubble canopy. One belly fin under the rear section. Large dorsal spine, flush with the canopy",
+   "tail": "Fin swept back and tapered fin with square tip. Flats are mid mounted on the body, swept back, and tapered with tapered with square tips",
+   "country_fix": "Soviet Union / Russia"
+  }
+ },
+ {
+  "short": "MiG-29",
+  "name": "MiG-29",
+  "role": "fighter jet",
+  "manual": {
+   "figure": "A-24",
+   "entry": "MiG-29 Fulcrum",
+   "country": "Russia",
+   "similar": "F/A-18 Hornet, F-16 Fighting Falcon, F-15 Eagle, Su-27 Flanker",
+   "role": "Attack, Counter air fighter",
+   "wings": "Swept-backed and tapered with square tips. LERXs are wide and curved down to the front. LERX begins on the nose below the mid-mount point, and the wings’ trailing edges end at a high mounted point",
+   "engines": "Twinjets mounted low and to the sides of the fuselage. Diagonal-shaped air intakes",
+   "fuselage": "Long, thin, slender body with pointed drooping nose",
+   "tail": "Fins have sharply tapered leading edges, canted outward with angular cutoff tips. Flats are high-mounted on the fuselage, movable, swept-back, and tapered with a negative slant",
+   "country_fix": "Soviet Union / Russia"
+  }
+ },
+ {
+  "short": "MiG-31",
+  "name": "MiG-31",
+  "role": "interceptor jet",
+  "manual": {
+   "figure": "B-10",
+   "entry": "MiG-31 Foxhound",
+   "country": "Russia",
+   "similar": "MiG-25 Foxbat, F-14 Tomcat, F-15 Eagle",
+   "role": "Interceptor, air superiority",
+   "wings": "Mid mounted and swept back with square tips and a negative slant. Four under-wing pylons",
+   "engines": "Two turbofans in the fuselage. Rectangular and diagonal cut air intakes on sides of the fuselage. Exhaust extend beyond the tail plane",
+   "fuselage": "Rectangular from the intakes to the exhausts. Long pointed nose. Bubble canopy",
+   "tail": "Fins back-tapered with angular tips and canted outward. Flats swept back and tapered, mid to low mounted on the body",
+   "country_fix": "Soviet Union / Russia"
+  }
+ },
+ {
+  "short": "Su-24",
+  "name": "Sukhoi Su-24",
+  "role": "strike jet",
+  "manual": {
+   "figure": "A-31",
+   "entry": "Su-24 Fencer",
+   "country": "Russia",
+   "similar": "Tornado, F-15 Eagle, MiG-23/27 Flogger",
+   "role": "All weather attack, fighter-bomber, strike",
+   "wings": "High-mounted, variable swept back and tapered",
+   "engines": "Twin turbofans. Air intakes are tapered away from the body, rectangular shaped and mounted on the body forward of the wings’ leading edges. Twin exhausts",
+   "fuselage": "Long, slender with a pointed solid nose and rectangular shaped body from the air intakes to the exhausts. Two belly fins and four pylons. Bubble canopy. Dorsal spine extends from the cockpit to the tail",
+   "tail": "Fin swept back and tapered with square tip. Flats high mounted on the fuselage swept back and tapered with angular tips",
+   "country_fix": "Soviet Union / Russia"
+  }
+ },
+ {
+  "short": "Su-25",
+  "name": "Sukhoi Su-25",
+  "role": "ground-attack jet",
+  "manual": {
+   "figure": "A-32",
+   "entry": "Su-25/28 Frogfoot",
+   "country": "Russia",
+   "similar": "Magister, Alpha Jet, Jaguar, AMX, A-10A Thunderbolt II",
+   "role": "CAS, ground-attack",
+   "wings": "High mounted and back tapered with straight trailing edges. Pods mounted at the square tips",
+   "engines": "Two turbojets mounted alongside the body under the wings. Semi-circular air intakes forward of the wings’ leading edges. Exhaust to the rear of the wings’ trailing edges",
+   "fuselage": "Long and slender rounded nose. Body tapers to the rear section that overhangs the exhausts. Stepped canopy",
+   "tail": "Swept-back and tapered fin with a square tip. Flats mid mounted on the fuselage, unequally tapered with blunt tips",
+   "country_fix": "Soviet Union / Russia"
+  }
+ },
+ {
+  "short": "Su-27",
+  "name": "Sukhoi Su-27",
+  "role": "fighter jet",
+  "manual": {
+   "figure": "B-13",
+   "entry": "Su-27 Flanker",
+   "country": "Russia",
+   "similar": "F-15 Eagle, F-14 Tomcat, MiG-29 Fulcrum",
+   "role": "Interceptor, air superiority",
+   "wings": "Mid-mounted; LERX extends downward and forward of the wing roots. Semi-delta with square tips",
+   "engines": "Two turbojets in the fuselage. Square diagonally cut air intakes mounted under the wings alongside the fuselage",
+   "fuselage": "Rectangular from air intakes to the tail. Pointed nose and bubble canopy",
+   "tail": "Fins swept back with a tapered fin, square tips and mounted outboard of the engines. Flats are mid mounted, swept back, and tapered",
+   "country_fix": "Soviet Union / Russia"
+  }
+ },
+ {
+  "short": "J-10",
+  "name": "Chengdu J-10",
+  "role": "fighter jet",
+  "manual": {
+   "figure": "A-14",
+   "entry": "J-10 (Jian-10/Annihilator-10)",
+   "country": "China",
+   "similar": "MiG-29 Fulcrum",
+   "role": "Multi-role ground-attack/fighter",
+   "wings": "",
+   "engines": "",
+   "fuselage": "",
+   "tail": "",
+   "withheld": "In TC 3-01.80 its wings, fuselage and tail descriptions are word for word the same as the JF-17's (and don't fit the J-10's canard delta), so the notes are not shown."
+  }
+ },
+ {
+  "short": "JF-17",
+  "name": "JF-17 Thunder",
+  "role": "fighter jet",
+  "manual": {
+   "figure": "A-15",
+   "entry": "JF-17 Thunder",
+   "country": "China/Pakistan",
+   "similar": "F-5A Freedom Fighter, F-16, T-38 Talon, Mirage F-1",
+   "role": "Multi-role ground-attack/fighter",
+   "wings": "",
+   "engines": "",
+   "fuselage": "",
+   "tail": "",
+   "withheld": "In TC 3-01.80 its wings, fuselage and tail descriptions are word for word the same as the J-10's, so the notes are not shown."
+  }
+ },
+ {
+  "short": "B-1B",
+  "name": "B-1B Lancer",
+  "role": "bomber",
+  "manual": {
+   "figure": "C-2",
+   "entry": "B-1B Lancer",
+   "country": "US",
+   "similar": "Tu-26 Backfire, Tu-160 Blackjack",
+   "role": "Supersonic, long range bomber",
+   "wings": "Low mounted, variable, swept back, and tapered with blunt tips. Leading edge root extension",
+   "engines": "Four turbofans: two side by side pods on each side of the fuselage square air intakes under the wings. Four exhausts",
+   "fuselage": "Long slender pointed nose and tail. Flattened belly except for engine pods. Body widens progressively from the LERX through the exhausts. Stepped canopy. Tapered tail section overhangs the exhausts. Tail cone",
+   "tail": "Swept back with a tapered fin with a square tip. Flats are mid mounted on fin swept back and tapered with blunt tips"
+  }
+ },
+ {
+  "short": "B-2",
+  "name": "B-2 Spirit",
+  "role": "stealth bomber",
+  "manual": {
+   "figure": "C-3",
+   "entry": "B-2 Spirit",
+   "country": "US",
+   "similar": "None",
+   "role": "Low-observable strategic bomber",
+   "wings": "Straight, swept back with leading edges, double-V trailing edges and square tips",
+   "engines": "Four turbofans mounted in pairs within wing structure. Exhausts over-wing",
+   "fuselage": "Blended flying wing with sharp pointed nose. Flush cockpit, bulging spine",
+   "tail": "No tail flats or fins"
+  }
+ },
+ {
+  "short": "B-52",
+  "name": "B-52 Stratofortress",
+  "role": "bomber",
+  "manual": {
+   "figure": "C-4",
+   "entry": "B-52 Stratofortress",
+   "country": "US",
+   "similar": "Tu-95 Bear",
+   "role": "Strategic bomber",
+   "wings": "High-mounted, swept-back, and tapered with blunt tips and a negative slant",
+   "engines": "Eight turbofans suspended in four pairs from pylons beneath the wings. Engines extend forward of the wings’ leading edges",
+   "fuselage": "Long, slender and tapers to the rear. Solid tapered nose. Stepped cockpit",
+   "tail": "Swept back, and tapered fin with square tip. Flats mid mounted on fuselage, swept back, and tapered with blunt tips"
+  }
+ },
+ {
+  "short": "Tu-22M",
+  "name": "Tupolev Tu-22M",
+  "role": "bomber",
+  "manual": {
+   "figure": "C-6",
+   "entry": "TU-22M/TU–26 Backfire",
+   "country": "Russia",
+   "similar": "B-1B Lancer, Tu-160 Blackjack",
+   "role": "Strategic medium bomber, maritime reconnaissance",
+   "wings": "Mid mounted, variable, swept back and tapered with curved tips. Wide wing root",
+   "engines": "Two turbofans mounted in body. Large rectangular air intakes. Dual exhausts",
+   "fuselage": "Long and slender with a solid pointed nose. Body is rectangular from the air intakes to the exhausts. Stepped cockpit",
+   "tail": "Fin is swept back and tapered with a square tip. Flats are mid mounted on body, swept back and tapered with blunt tips",
+   "country_fix": "Soviet Union / Russia"
+  }
+ },
+ {
+  "short": "Tu-95",
+  "name": "Tupolev Tu-95",
+  "role": "turboprop bomber",
+  "manual": {
+   "figure": "C-7",
+   "entry": "TU-95 Bear",
+   "country": "Russia",
+   "similar": "B-52 Stratofortress",
+   "role": "Strategic bomber, also maritime",
+   "wings": "Mid mounted, swept back, and tapered with blunt tips",
+   "engines": "Four turboprops with contra-rotating propellers located on the wings. Engine nacelles extend well beyond the wings’ leading edges",
+   "fuselage": "Tube shaped with rounded nose; tapers to the rear. Stepped cockpit. Tail gun compartment",
+   "tail": "Fin swept back and tapered with a square tip. Flats low mounted on the fin, swept back, and tapered",
+   "country_fix": "Soviet Union / Russia"
+  }
+ },
+ {
+  "short": "Tu-160",
+  "name": "Tupolev Tu-160",
+  "role": "bomber",
+  "manual": {
+   "figure": "C-8",
+   "entry": "Tu-160 Blackjack",
+   "country": "Russia",
+   "similar": "B-1B Lancer, Tu-26 Backfire",
+   "role": "Strategic bomber",
+   "wings": "Low mounted, swept back and tapered. Variable geometry wings with large fixed center section",
+   "engines": "Four turbofans mounted in pairs under the fixed center section. Square intakes. Exhausts extend behind the wings’ trailing edges",
+   "fuselage": "Slim structure. Long, pointed, slightly upturned nose section. Stepped canopy",
+   "tail": "Flats are swept back, tapered and mid mounted on the fin. Tail fin is back tapered with a square tip. Fin has a fairing in the leading edge. Tail cone is located past the tail section",
+   "country_fix": "Soviet Union / Russia"
+  }
+ },
+ {
+  "short": "C-130",
+  "name": "C-130 Hercules",
+  "role": "military transport aircraft",
+  "manual": {
+   "figure": "D-11",
+   "entry": "C-130 Hercules/C-130J Super Hercules",
+   "country": "US",
+   "similar": "An-12 Cub, C-160 Transall, G-222",
+   "role": "Transport, cargo, airdrop, extraction, air refueling, recon, gunship",
+   "wings": "High mounted with straight leading edges, forward tapered trailing edges and blunt tips",
+   "engines": "Four turboprops mounted under and extending beyond wings’ leading edges",
+   "fuselage": "Wide and circular with solid with a blunt nose. Stepped cockpit. Upswept rear section",
+   "tail": "Flats equally tapered and high mounted on the body. Tall tail fin tapered with a blunt tip"
+  }
+ },
+ {
+  "short": "C-17",
+  "name": "C-17 Globemaster III",
+  "role": "military transport aircraft",
+  "manual": {
+   "figure": "D-10",
+   "entry": "C-17A Globemaster III",
+   "country": "US",
+   "similar": "C-5 Galaxy, Il-76 Candid",
+   "role": "Long-range and intra-theatre heavy cargo transport (troops, heavy equipment, helicopters)",
+   "wings": "High mounted, swept back, tapered with a negative slant. Winglets located at wing tips",
+   "engines": "Four turbofans mounted on pylons under wings with round intakes",
+   "fuselage": "Round and tapers to tail cone. Upswept rear section. Flush cockpit and a round nose",
+   "tail": "Fin swept back and untapered. Flats swept back, tapered, mounted high on fin forming a T"
+  }
+ },
+ {
+  "short": "C-5",
+  "name": "C-5 Galaxy",
+  "role": "military transport aircraft",
+  "manual": {
+   "figure": "D-9",
+   "entry": "C-5 Galaxy",
+   "country": "US",
+   "similar": "C-17A Globemaster III, Il-76 Candid, An-124 Condor",
+   "role": "Heavy-transport (345 equipped troops), heavy-cargo (armored vehicles, weapons, helicopters)",
+   "wings": "High mounted, swept-back, and tapered with curved tips and negative slant",
+   "engines": "Four turbofans, suspended on pylons, and extending forward of the wings’ leading edges. Round air intakes",
+   "fuselage": "Large, cigar shaped, and tapered to tail section. Slightly tapered, rounded nose. Stepped cockpit. Landing gear bulges at lower midsection. Upswept rear section",
+   "tail": "Swept back, tapered tail flats and high mounted on a swept back, tapered tail fin forming a T"
+  }
+ },
+ {
+  "short": "An-12",
+  "name": "Antonov An-12",
+  "role": "military transport aircraft",
+  "manual": {
+   "figure": "D-2",
+   "entry": "AN-12 Cub",
+   "country": "Russia",
+   "similar": "C-130 Hercules, C-160 Transall, G-222",
+   "role": "Medium cargo/transport (100 equipped troops, vehicles, and weapons), ECM, ELINT",
+   "wings": "High-mounted with drooping outer wing panels, back-tapered leading edges, straight trailing edges, and blunt tips",
+   "engines": "Four turboprop engines mounted under the wings’ leading edges",
+   "fuselage": "Round slender body with stepped cockpit and glassed in nose. Landing gear pods bulge at lower body midsection. Upswept rear section",
+   "tail": "Flats are unequally tapered with blunt tips and mounted high on the fuselage. Fin is tapered with a blunt tip and a step in the leading edge. Two 23-mm guns in tail turret",
+   "country_fix": "Soviet Union (Antonov, Kyiv, Ukraine)"
+  }
+ },
+ {
+  "short": "An-26",
+  "name": "Antonov An-26",
+  "role": "military transport aircraft",
+  "manual": {
+   "figure": "D-3",
+   "entry": "AN-24 Coke, AN-26 Curl",
+   "country": "Russia",
+   "similar": "An-32 Cline, IL-20 Coot, P-3C Orion, An-12 Cub",
+   "role": "Short haul, light-transport, cargo (40 equipped troops, small vehicles) paratroop",
+   "wings": "High-mounted and equally tapered from the engines to the blunt tips",
+   "engines": "Two turboprops mounted in pods beneath the wings. Pods extend beyond the wings’ leading and trailing edges",
+   "fuselage": "Long, slender, upswept rear section. Solid rounded nose. Stepped cockpit",
+   "tail": "Fin is back tapered with a blunt tip and angular fairing. Flats are high mounted on the body, back tapered with blunt tips, and have a positive slant",
+   "country_fix": "Soviet Union (Antonov, Kyiv, Ukraine)"
+  }
+ },
+ {
+  "short": "An-124",
+  "name": "Antonov An-124",
+  "role": "heavy transport aircraft",
+  "manual": {
+   "figure": "D-6",
+   "entry": "AN-124 Condor",
+   "country": "Russia",
+   "similar": "C-5B Galaxy, C-17A Globemaster III",
+   "role": "Strategic transport",
+   "wings": "High mounted, swept back, and tapered with curved tips. Negative slant",
+   "engines": "Four turbofans mounted on pylons under the wings",
+   "fuselage": "Thick, oval, rounded nose and tapers to the rear. Stepped canopy",
+   "tail": "Fin swept back and tapered with rounded tips. Flats swept back, tapered and mid mounted on the body",
+   "country_fix": "Soviet Union (Antonov, Kyiv, Ukraine)"
+  }
+ },
+ {
+  "short": "Il-76",
+  "name": "Ilyushin Il-76",
+  "role": "military transport aircraft",
+  "manual": {
+   "figure": "D-14",
+   "entry": "IL-76 Candid",
+   "country": "Russia",
+   "similar": "C-5 Galaxy, C-17A Globemaster III",
+   "role": "Heavy transport, cargo (tanks, guns, and other equipment)",
+   "wings": "High mounted, swept back and tapered with blunt tips. Slight negative slant",
+   "engines": "Four turbofans mounted on pylons under and extending beyond wings’ leading edges",
+   "fuselage": "Long, round and tapering to the rear. Round nose with radome on the chin. Bottom portion of nose glassed in. Flush cockpit",
+   "tail": "Flats swept back, tapered and high mounted on a swept back, tapered tail fin forming a T",
+   "country_fix": "Soviet Union / Russia"
+  }
+ },
+ {
+  "short": "MQ-1",
+  "name": "MQ-1 Predator",
+  "role": "military drone",
+  "manual": {
+   "figure": "F-13",
+   "entry": "MQ-1 Predator",
+   "country": "US",
+   "similar": "D-4 NPU",
+   "role": "Reconnaissance, surveillance, targeting, and attack",
+   "wings": "Low-mounted and sharply tapered with a slight positive slant",
+   "engines": "Single, prop driven and mounted on rear in the opposing position",
+   "fuselage": "Round, tubular. Bulging at the front one-third",
+   "tail": "Low-mounted rectangular flats and sharp negative slant. No fin"
+  }
+ },
+ {
+  "short": "MQ-9",
+  "name": "MQ-9 Reaper",
+  "role": "military drone",
+  "manual": {
+   "figure": "F-18",
+   "entry": "MQ-9 Reaper",
+   "country": "US",
+   "similar": "D-4 NPU",
+   "role": "Multi-roles",
+   "wings": "Low-mounted and sharply tapered with a slight positive slant",
+   "engines": "Single, prop driven and mounted on rear in the opposing position",
+   "fuselage": "Round, tubular. Bulging at the front one-third",
+   "tail": "Back tapered V-type flats on sides of engine with a tail fin on the bottom of the fuselage"
+  }
+ },
+ {
+  "short": "RQ-4",
+  "name": "RQ-4 Global Hawk",
+  "role": "high-altitude surveillance drone",
+  "manual": {
+   "figure": "F-14",
+   "entry": "RQ-4B Global Hawk",
+   "country": "US",
+   "similar": "None",
+   "role": "Reconnaissance, surveillance, and targeting acquisition",
+   "wings": "Low-mounted, swept-back with a slight positive slant",
+   "engines": "Turbofan engine mounted top of the fuselage at the rear. Semi-circular intake and a round exhaust at the end of the fuselage",
+   "fuselage": "Unique shape. Nose cone is bulged and the fuselage tapers at the rear",
+   "tail": "Two low-mounted outward-angled tail fins back tapered with square tips. Two small under fuselage ventral strakes"
+  }
+ },
+ {
+  "short": "AH-64",
+  "name": "AH-64 Apache",
+  "role": "attack helicopter",
+  "manual": {
+   "figure": "G-3",
+   "entry": "AH-64 Apache",
+   "country": "US",
+   "similar": "Mi-28 Havoc, Mangusta A129, Mi-24 Hind, Ka-50 Hokum",
+   "role": "Advanced attack helicopter",
+   "wings": "Four-blade main rotor mounted above body midsection. Blade tips are swept-back. Short, stubby, weapon-carrying wings are mid-mounted with square tips",
+   "engines": "Two turboshaft engines mounted high and outside the fuselage and to rear of the cockpit",
+   "fuselage": "Blunt nose, flat-plated, and glassed-in cockpit. Fixed landing gear. Flat belly except for chain gun",
+   "tail": "Large, equally tapered flats with square tips and low-mounted on fin. Swept-back fin with square tip. Rotor on the top left of fin"
+  }
+ },
+ {
+  "short": "AH-1",
+  "name": "AH-1 Cobra",
+  "role": "attack helicopter",
+  "manual": {
+   "figure": "G-2",
+   "entry": "AH-1F Cobra",
+   "country": "US",
+   "similar": "Mi-24 Hind, Mangusta A129, AH-64 Apache",
+   "role": "Attack helicopter",
+   "wings": "Large, dual-blade main rotor. Weapon-carrying wings are mid-mounted, short, and stubby",
+   "engines": "One turboshaft mounted on top of the body forming a hump-like appearance. Single exhaust",
+   "fuselage": "Thin, oval body with a short, pointed nose. Stepped, flat-plated canopy and tapered rear section. Low-mounted, tubular tail boom",
+   "tail": "Small flats are mid-mounted, swept-back, tapered, blunt-tipped, and forward of the fin. Swept-back fin is tapered. Rotor on the right"
+  },
+  "note": "The manual describes the AH-1F. Later AH-1W and AH-1Z have two engines, and the AH-1Z has four-blade rotors."
+ },
+ {
+  "short": "UH-60",
+  "name": "UH-60 Black Hawk",
+  "role": "military helicopter",
+  "manual": {
+   "figure": "G-31",
+   "entry": "UH-60A Black Hawk",
+   "country": "US",
+   "similar": "Hirundo A109, Mi-24 Hind, Mi-8 Hip, SA 330 Puma",
+   "role": "Assault-transport (11 equipped troops), multipurpose",
+   "wings": "Four-blade main rotor with swept-back tips mounted on top center of fuselage",
+   "engines": "Two turboshaft engines within a hump on top of fuselage. Semicircular air intakes. Oval exhausts",
+   "fuselage": "Slender, rectangular fuselage tapers to the rear. Rounded nose with stepped cockpit. Fixed landing gear",
+   "tail": "Boom tapers to a high, swept-back fin with tail rotor on right. Large, unequally tapered flat mounted low on the fin"
+  }
+ },
+ {
+  "short": "CH-47",
+  "name": "CH-47 Chinook",
+  "role": "twin-rotor transport helicopter",
+  "manual": {
+   "figure": "G-8",
+   "entry": "CH-47 Chinook",
+   "country": "US",
+   "similar": "CH-46 Sea Knight",
+   "role": "Transport, cargo (44 equipped troops), recovery",
+   "wings": "Two three-blade main rotors, one above the nose and one above the tail section",
+   "engines": "Two turboshafts in pods, one on each side of thick tail fin",
+   "fuselage": "Thick, box-like body with bulges along the sides of the midsection. Tapered front and rear. Glassed-in, stepped cockpit above a short, rounded nose. Fixed landing gear",
+   "tail": "High, thick tail fin"
+  }
+ },
+ {
+  "short": "NH90",
+  "name": "NH90",
+  "role": "military helicopter",
+  "manual": {
+   "figure": "G-24",
+   "entry": "NH90",
+   "country": "France",
+   "similar": "",
+   "role": "Medium transport/utility helicopter, Transport (20 troops)/cargo",
+   "wings": "Four-blade main rotor mounted above the body midsection seated low on the fuselage roof. Short, wide, tapered, carrying wings mounted to the rear of body midsection for retracting landing gear",
+   "engines": "Two turboshafts in pods mounted alongside the top of the fuselage. Two circular exhausts ports at the rear of the engines",
+   "fuselage": "Rectangular shape fuselage with a short nose cone. Retractable landing gear",
+   "tail": "Tapering tail boom to swept-back fin. Horizontal plane on the lower right of the tail fin. Four-blade rotor mounted on left",
+   "country_fix": "France, Germany, Italy, Netherlands (NHIndustries)"
+  }
+ },
+ {
+  "short": "Tiger",
+  "name": "Eurocopter Tiger",
+  "role": "attack helicopter",
+  "manual": {
+   "figure": "G-27",
+   "entry": "PAH-2 Tiger/EC-665 Tiger",
+   "country": "Germany, France",
+   "similar": "AH-1 Cobra, AH-64 Apache",
+   "role": "Scout, anti-tank, fire support, escort",
+   "wings": "Two-blade main rotor on top of aircraft midsection",
+   "engines": "One turboshaft engine on top rear of midsection in a hump-like fairing",
+   "fuselage": "Oval body, pointed nose, and tapered rear section to a mid-mounted tail boom",
+   "tail": "Mid-mounted, rectangular flat with two swept-back and tapered fins. A center tail fin with the tail rotor on the right"
+  }
+ },
+ {
+  "short": "Mi-8/17",
+  "name": "Mil Mi-8/Mi-17",
+  "role": "military transport helicopter",
+  "manual": {
+   "figure": "G-20",
+   "entry": "Mi-17/Mi-8 Hip",
+   "country": "Russia",
+   "similar": "SA-330 Puma, Mi-2 Hoplite, Super Frelon",
+   "role": "Armed assault-transport (24 equipped troops, light weapons, and vehicles)",
+   "wings": "Large, five-blade main rotor over the engine at the body midsection. Weapon-carrying platform at lower body midsection",
+   "engines": "Twin turboshafts mounted on top of the fuselage. Two round air intakes just above the cockpit. Rounded exhaust ports",
+   "fuselage": "Long, bus-like body with rounded nose and glassed-in cockpit. Two fuel pods offset and mounted low on the body. Upswept rear section. Tricycle landing gear",
+   "tail": "Tail boom tapers to the small, swept-back, and tapered fin with rotor on top right or left. Small flats of the fin",
+   "country_fix": "Soviet Union / Russia"
+  }
+ },
+ {
+  "short": "Mi-24",
+  "name": "Mil Mi-24",
+  "role": "attack helicopter",
+  "manual": {
+   "figure": "G-21",
+   "entry": "Mi-24/25/35 Hind",
+   "country": "Russia",
+   "similar": "AH-1 Cobra,UH-60 Black Hawk, AH-64 Apache, Mangusta A129",
+   "role": "Assault, gunship, antitank",
+   "wings": "Five-blade main rotor mounted on top of fuselage midsection. Short, stubby, weapon-carrying wings mounted at midsection",
+   "engines": "Two turboshafts mounted above body midsection. Two round air intakes located just above the cockpit. Exhaust ports on sides of engine(s)",
+   "fuselage": "Hind A: Large, oval-shaped body, glassed-in cockpit, and fuselage tapering at the rear to the tail boom. Hind D: Large, oval-shaped body, nose modification with tandem bubble canopies, and a chin-mounted turret",
+   "tail": "Swept-back, tapered fin with rotor on right on some models. Tapered flats on boom just forward of the fin",
+   "country_fix": "Soviet Union / Russia"
+  }
+ },
+ {
+  "short": "Mi-26",
+  "name": "Mil Mi-26",
+  "role": "heavy transport helicopter",
+  "manual": {
+   "figure": "G-22",
+   "entry": "Mi-26 Halo",
+   "country": "Russia",
+   "similar": "Mi-6 Hook",
+   "role": "Heavy cargo-transport (100+ equipped troops, armored vehicles)",
+   "wings": "Eight-blade main rotor mounted above the fuselage midsection on a hump",
+   "engines": "Two turboshafts mounted on top of the cabin. Round air intakes above and behind the cockpit. Exhaust ports at sides of engines",
+   "fuselage": "Long, bus-like body tapers to the nose and rear. Upswept rear section. Rounded nose and stepped-up cockpit. Fixed tricycle landing gear",
+   "tail": "Swept-back, slightly tapered fin with large rotor on right side. Flats are forward-tapered and low-mounted on leading edge of the fin",
+   "country_fix": "Soviet Union / Russia"
+  }
+ },
+ {
+  "short": "Mi-28",
+  "name": "Mil Mi-28",
+  "role": "attack helicopter",
+  "manual": {
+   "figure": "G-23",
+   "entry": "Mi-28 Havoc",
+   "country": "Russia",
+   "similar": "Mangusta A129, AH-64 Apache, AH-1F Cobra",
+   "role": "Attack",
+   "wings": "Five-blade main rotor mounted above the body midsection. Short, wide, tapered, weapon-carrying wings mounted to the rear of body midsection",
+   "engines": "Two turboshafts in pods mounted alongside the top of the fuselage. Down turned exhausts",
+   "fuselage": "Slender and tapers to the tail boom and nose. Tandem, stepped-up cockpits. Cannon mounted beneath the belly. Fixed landing gear",
+   "tail": "Tapering tail boom to swept-back fin. Flat high-mounted on the fin. Rotor mounted on right",
+   "country_fix": "Soviet Union / Russia"
+  }
+ },
+ {
+  "short": "Ka-52",
+  "name": "Kamov Ka-52",
+  "role": "coaxial-rotor attack helicopter",
+  "manual": {
+   "figure": "G-16",
+   "entry": "Ka-50 Hokum A/Ka-52 Hokum B",
+   "country": "Russia",
+   "similar": "Hirundo A109, Mangusta A129, AH-64 Apache, AH-1F Cobra",
+   "role": "Anti-helicopter and gunship",
+   "wings": "Coaxial, contra rotating, three-blade main rotors, widely separated with swept-back tips. Equally tapered, short, stubby, weapon carrying wings with end plates",
+   "engines": "Twin turboshafts mounted high on the fuselage above the stubby wings. Semicircular air intakes. Exhausts are turned outward",
+   "fuselage": "Streamlined body tapers to the front and rear. Flat-bottomed except for underbelly gun pod and sensor. Flat plated glassed-in canopy",
+   "tail": "Thick, tapering tail boom. Back-tapered tail fin with a square tip. Flats are high-mounted on the tail boom with end plates. Flats are located forward of the fin. No tail rotor"
+  }
+ },
+ {
+  "short": "V-22",
+  "name": "V-22 Osprey",
+  "role": "tiltrotor aircraft",
+  "manual": {
+   "figure": "E-9",
+   "entry": "MV-22 Osprey",
+   "country": "US",
+   "similar": "None",
+   "role": "Transport (24 equipped troops), Cargo, Rescue",
+   "wings": "High-mounted, constant-chord with slight forward sweep. Two, three-bladed prop-rotors mounted at tips of wings",
+   "engines": "Two turboshaft engines. Each engine is housed in a streamlined nacelle at the end of the wing assembly",
+   "fuselage": "Optimized for transport, upswept rear with loading ramp and landing gear sponsons. Twin fins of moderate sweepback",
+   "tail": "Swept-back, dual tapered fins with square tips mounted on tail flat which are mid-mounted on the upswept fuselage tail"
+  }
+ },
+ {
+  "short": "Su-34",
+  "name": "Sukhoi Su-34",
+  "role": "strike jet",
+  "manual": null,
+  "origin": "Russia"
+ },
+ {
+  "short": "Su-35",
+  "name": "Sukhoi Su-35",
+  "role": "fighter jet",
+  "manual": null,
+  "origin": "Russia"
+ },
+ {
+  "short": "Su-57",
+  "name": "Sukhoi Su-57",
+  "role": "stealth fighter jet",
+  "manual": null,
+  "origin": "Russia"
+ },
+ {
+  "short": "J-20",
+  "name": "Chengdu J-20",
+  "role": "stealth fighter jet",
+  "manual": null,
+  "origin": "China"
+ },
+ {
+  "short": "Tejas",
+  "name": "HAL Tejas",
+  "role": "light fighter jet",
+  "manual": null,
+  "origin": "India"
+ },
+ {
+  "short": "Bayraktar TB2",
+  "name": "Bayraktar TB2",
+  "role": "military drone",
+  "manual": null,
+  "origin": "Türkiye"
+ },
+ {
+  "short": "Shahed-136",
+  "name": "Shahed-136",
+  "role": "loitering munition drone",
+  "manual": null,
+  "origin": "Iran",
+  "note": "Also built in Russia as the Geran-2; some reference photos are of Geran-2 wreckage."
+ },
+ {
+  "short": "Wing Loong II",
+  "name": "Wing Loong II",
+  "role": "military drone",
+  "manual": null,
+  "origin": "China"
+ },
+ {
+  "short": "E-3",
+  "name": "Boeing E-3 Sentry",
+  "role": "airborne early warning aircraft",
+  "manual": null,
+  "origin": "US"
+ }
+]

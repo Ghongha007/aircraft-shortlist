@@ -1,0 +1,25 @@
+<!doctype html><meta charset="utf-8"><pre id="status">starting</pre>
+<script src="https://cdn.jsdelivr.net/npm/onnxruntime-web@1.31.1/dist/ort.wasm.min.js"></script>
+<script src="../../aircraft-shortlist/embed.js"></script>
+<script>
+// Embeds every photo in the manifest with the same code the page uses. Results stay in window.__emb (base64 float32),
+// keyed by file path; already-embedded files (passed in ?skip= via window.__skip) are not redone.
+(async () => {
+  const st = document.getElementById("status");
+  try {
+    const man = await (await fetch("../photos/manifest.json?" + Date.now())).json();
+    const files = man.types.flatMap((t) => t.files.map((f) => f.file));
+    const skip = new Set(window.__skip || []);
+    const todo = files.filter((f) => !skip.has(f));
+    const s = await AS.createSession("../model/vision_model_quantized.onnx");
+    window.__emb = {};
+    const b64 = (v) => { const u = new Uint8Array(v.buffer); let s = ""; for (let i = 0; i < u.length; i++) s += String.fromCharCode(u[i]); return btoa(s); };
+    for (let i = 0; i < todo.length; i++) {
+      const im = new Image(); im.src = "../" + todo[i];
+      try { await im.decode(); window.__emb[todo[i]] = b64(await AS.embedImage(s, im)); } catch (e) { window.__emb[todo[i]] = "ERROR " + e.message; }
+      if (i % 10 === 0) st.textContent = `working ${i}/${todo.length}`;
+    }
+    st.textContent = `Done ${Object.keys(window.__emb).length} of ${files.length}`;
+  } catch (e) { st.textContent = "Done ERROR " + e.message; }
+})();
+</script>

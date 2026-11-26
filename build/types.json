@@ -1,0 +1,302 @@
+[
+ [
+  "F-16",
+  "F-16 Fighting Falcon",
+  "General Dynamics F-16 Fighting Falcon"
+ ],
+ [
+  "F-15",
+  "F-15 Eagle",
+  "McDonnell Douglas F-15 Eagle"
+ ],
+ [
+  "F-22",
+  "F-22 Raptor",
+  "Lockheed Martin F-22 Raptor"
+ ],
+ [
+  "F-35",
+  "F-35 Lightning II",
+  "Lockheed Martin F-35 Lightning II"
+ ],
+ [
+  "F/A-18",
+  "F/A-18 Hornet",
+  "McDonnell Douglas F/A-18 Hornet"
+ ],
+ [
+  "A-10",
+  "A-10C Thunderbolt II",
+  "Fairchild Republic A-10 Thunderbolt II"
+ ],
+ [
+  "F-14",
+  "F-14 Tomcat",
+  "Grumman F-14 Tomcat"
+ ],
+ [
+  "Typhoon",
+  "Typhoon",
+  "Eurofighter Typhoon"
+ ],
+ [
+  "Rafale",
+  "Rafale",
+  "Dassault Rafale"
+ ],
+ [
+  "Gripen",
+  "JAS-39 Gripen",
+  "Saab JAS 39 Gripen"
+ ],
+ [
+  "Mirage 2000",
+  "Mirage 2000",
+  "Dassault Mirage 2000"
+ ],
+ [
+  "Tornado",
+  "Tornado IDS",
+  "Panavia Tornado"
+ ],
+ [
+  "Hawk",
+  "Hawk",
+  "BAE Systems Hawk"
+ ],
+ [
+  "Harrier II",
+  "AV-8B Harrier II",
+  "McDonnell Douglas AV-8B Harrier II"
+ ],
+ [
+  "Super Tucano",
+  "Embracer A-29 Super Tucano",
+  "Embraer EMB 314 Super Tucano"
+ ],
+ [
+  "MiG-21",
+  "MiG-21 Fishbed",
+  "Mikoyan-Gurevich MiG-21"
+ ],
+ [
+  "MiG-29",
+  "MiG-29 Fulcrum",
+  "Mikoyan MiG-29"
+ ],
+ [
+  "MiG-31",
+  "MiG-31 Foxhound",
+  "Mikoyan MiG-31"
+ ],
+ [
+  "Su-24",
+  "Su-24 Fencer",
+  "Sukhoi Su-24"
+ ],
+ [
+  "Su-25",
+  "Su-25/28 Frogfoot",
+  "Sukhoi Su-25"
+ ],
+ [
+  "Su-27",
+  "Su-27 Flanker",
+  "Sukhoi Su-27"
+ ],
+ [
+  "J-10",
+  "J-10 (Jian-10/Annihilator-10)",
+  "Chengdu J-10"
+ ],
+ [
+  "JF-17",
+  "JF-17 Thunder",
+  "CAC/PAC JF-17 Thunder"
+ ],
+ [
+  "B-1B",
+  "B-1B Lancer",
+  "Rockwell B-1 Lancer"
+ ],
+ [
+  "B-2",
+  "B-2 Spirit",
+  "Northrop Grumman B-2 Spirit"
+ ],
+ [
+  "B-52",
+  "B-52 Stratofortress",
+  "Boeing B-52 Stratofortress"
+ ],
+ [
+  "Tu-22M",
+  "TU-22M/TU\u201326 Backfire",
+  "Tupolev Tu-22M"
+ ],
+ [
+  "Tu-95",
+  "TU-95 Bear",
+  "Tupolev Tu-95"
+ ],
+ [
+  "Tu-160",
+  "Tu-160 Blackjack",
+  "Tupolev Tu-160"
+ ],
+ [
+  "C-130",
+  "C-130 Hercules/C-130J Super Hercules",
+  "Lockheed C-130 Hercules"
+ ],
+ [
+  "C-17",
+  "C-17A Globemaster III",
+  "Boeing C-17 Globemaster III"
+ ],
+ [
+  "C-5",
+  "C-5 Galaxy",
+  "Lockheed C-5 Galaxy"
+ ],
+ [
+  "An-12",
+  "AN-12 Cub",
+  "Antonov An-12"
+ ],
+ [
+  "An-26",
+  "AN-24 Coke, AN-26 Curl",
+  "Antonov An-26"
+ ],
+ [
+  "An-124",
+  "AN-124 Condor",
+  "Antonov An-124"
+ ],
+ [
+  "Il-76",
+  "IL-76 Candid",
+  "Ilyushin Il-76"
+ ],
+ [
+  "MQ-1",
+  "MQ-1 Predator",
+  "General Atomics MQ-1 Predator"
+ ],
+ [
+  "MQ-9",
+  "MQ-9 Reaper",
+  "General Atomics MQ-9 Reaper"
+ ],
+ [
+  "RQ-4",
+  "RQ-4B Global Hawk",
+  "Northrop Grumman RQ-4 Global Hawk"
+ ],
+ [
+  "AH-64",
+  "AH-64 Apache",
+  "Boeing AH-64 Apache"
+ ],
+ [
+  "AH-1",
+  "AH-1F Cobra",
+  "Bell AH-1 Cobra"
+ ],
+ [
+  "UH-60",
+  "UH-60A Black Hawk",
+  "Sikorsky UH-60 Black Hawk"
+ ],
+ [
+  "CH-47",
+  "CH-47 Chinook",
+  "Boeing CH-47 Chinook"
+ ],
+ [
+  "NH90",
+  "NH90",
+  "NHIndustries NH90"
+ ],
+ [
+  "Tiger",
+  "PAH-2 Tiger/EC-665 Tiger",
+  "Eurocopter Tiger"
+ ],
+ [
+  "Mi-8/17",
+  "Mi-17/Mi-8 Hip",
+  "Mil Mi-8"
+ ],
+ [
+  "Mi-24",
+  "Mi-24/25/35 Hind",
+  "Mil Mi-24"
+ ],
+ [
+  "Mi-26",
+  "Mi-26 Halo",
+  "Mil Mi-26"
+ ],
+ [
+  "Mi-28",
+  "Mi-28 Havoc",
+  "Mil Mi-28"
+ ],
+ [
+  "Ka-52",
+  "Ka-50 Hokum A/Ka-52 Hokum B",
+  "Kamov Ka-52"
+ ],
+ [
+  "V-22",
+  "MV-22 Osprey",
+  "Bell Boeing V-22 Osprey"
+ ],
+ [
+  "Su-34",
+  null,
+  "Sukhoi Su-34"
+ ],
+ [
+  "Su-35",
+  null,
+  "Sukhoi Su-35"
+ ],
+ [
+  "Su-57",
+  null,
+  "Sukhoi Su-57"
+ ],
+ [
+  "J-20",
+  null,
+  "Chengdu J-20"
+ ],
+ [
+  "Tejas",
+  null,
+  "HAL Tejas"
+ ],
+ [
+  "Bayraktar TB2",
+  null,
+  "Baykar Bayraktar TB2"
+ ],
+ [
+  "Shahed-136",
+  null,
+  "HESA Shahed 136"
+ ],
+ [
+  "Wing Loong II",
+  null,
+  "Wing Loong II"
+ ],
+ [
+  "E-3",
+  null,
+  "Boeing E-3 Sentry"
+ ]
+]
