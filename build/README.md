@@ -40,3 +40,7 @@ aircraft-shortlist/          # the repo; make_data.py writes data.js here (or se
 `types_meta.json` holds each type's name, role and the text of its entry in TC 3-01.80 (country of origin,
 look-alikes, wings, engines, fuselage, tail), with a note where that text is withheld. See [DATASETS.md](DATASETS.md)
 for the other datasets and models that were checked.
+
+The README pictures are made from `data.js`: `python3 build/make_banner.py` writes the animated banner
+(`assets/banner.svg`, three real test results), and `python3 build/make_grid.py [font.ttf]` writes the grid of the 59
+reference photos (`assets/types.jpg`) and its credits list (`assets/types-credits.md`), which is pasted into the README.
