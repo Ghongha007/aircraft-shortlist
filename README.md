@@ -179,6 +179,7 @@ Made by [OSINT JOURNO](https://github.com/OSINT-JOURNO).
 
 ## Related
 
+- [photo-time-check](https://github.com/Ghongha007/photo-time-check): when could this photo have been taken? Metadata and shadows
 - [id-decoder](https://github.com/Ghongha007/id-decoder): what a ship or aircraft identifier tells you
 - [video-keyframes](https://github.com/Ghongha007/video-keyframes): sharp frames from each scene, for reverse image search
 - [aitrace](https://github.com/Ghongha007/aitrace): check what an image or video file says about how it was made
